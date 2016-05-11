@@ -1,0 +1,1 @@
+TODO: Checker for first note not at beat 0. Fix: Adjust GAP and align to 0
